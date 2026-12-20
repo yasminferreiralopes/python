@@ -1,5 +1,6 @@
 # python
 Tentando criar própria ia do zero sem entender nada de programação 
+ainda to testando os comando e aprendendo a programar junto 
 
 
 
